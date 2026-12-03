@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "version_code": 21,
+  "version": "1.5.10-test",
+  "version_code": 30,
   "apk_url": "https://github.com/tiagocorreiarodrigues-png/caminhada-infinita-downloads/releases/latest/download/CaminhadaInfinita.apk",
-  "release_url": "https://github.com/tiagocorreiarodrigues-png/caminhada-infinita-downloads/releases/tag/v1.5.0-21",
+  "release_url": "https://github.com/tiagocorreiarodrigues-png/caminhada-infinita-downloads/releases/tag/v1.5.10-test-30",
   "package_name": "com.techtu.caminhadainfinita",
-  "sha256": "ff4ee6d5e1785d68432b123787e4ba56b1c775b7401002ebdbd2aa595babb7c9",
-  "apk_size": 66512306
+  "sha256": "bae004e61d822bb837bc1bd4ea541fc00c0d430d9f9413145e6db522508d9468",
+  "apk_size": 66512354
 }
